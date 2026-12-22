@@ -4,6 +4,7 @@ import HomePage from "./pages/HomePage";
 import PegSolitairePage from "./pages/PegSolitairePage";
 import GardenPage from "./pages/garden/GardenPage";
 import ModelRailwayPage from "./pages/model-railway/ModelRailwayPage";
+import BiblePage from "./pages/BiblePage";
 
 export default function App() {
   return (
@@ -13,6 +14,7 @@ export default function App() {
         <Route path="/peg-solitaire/" element={<PegSolitairePage />} />
         <Route path="/garden/" element={<GardenPage />} />
         <Route path="/model-railway/" element={<ModelRailwayPage />} />
+        <Route path="/unknown/" element={<BiblePage />} />
       </Routes>
     </BrowserRouter>
   );
