@@ -1,8 +1,4 @@
-import ImageCarousel, {
-  type CarouselImage,
-} from "../../components/image-carousel/ImageCarousel";
-import Body from "../../components/typography/Body";
-import H3 from "../../components/typography/H3";
+import { type CarouselImage } from "../../components/image-carousel/ImageCarousel";
 
 import image1 from "../../assets/photos/landscaping-steps/landscaping-steps-1.webp";
 import image2 from "../../assets/photos/landscaping-steps/landscaping-steps-2.webp";
@@ -13,13 +9,13 @@ import image6 from "../../assets/photos/landscaping-steps/landscaping-steps-6.we
 import image7 from "../../assets/photos/landscaping-steps/landscaping-steps-7.webp";
 import image8 from "../../assets/photos/landscaping-steps/landscaping-steps-8.webp";
 import image9 from "../../assets/photos/landscaping-steps/landscaping-steps-9.webp";
-import image10 from "../../assets/photos/landscaping-steps/landscaping-steps-10.webp";
+// import image10 from "../../assets/photos/landscaping-steps/landscaping-steps-10.webp";
 import image11 from "../../assets/photos/landscaping-steps/landscaping-steps-11.webp";
 import image12 from "../../assets/photos/landscaping-steps/landscaping-steps-12.webp";
 import image13 from "../../assets/photos/landscaping-steps/landscaping-steps-13.webp";
 import image14 from "../../assets/photos/landscaping-steps/landscaping-steps-14.webp";
-import image15 from "../../assets/photos/landscaping-steps/landscaping-steps-15.webp";
-import image16 from "../../assets/photos/landscaping-steps/landscaping-steps-16.webp";
+// import image15 from "../../assets/photos/landscaping-steps/landscaping-steps-15.webp";
+// import image16 from "../../assets/photos/landscaping-steps/landscaping-steps-16.webp";
 import ProjectLayout from "../../components/project-layout/ProjectLayout";
 
 const landscapingImages: CarouselImage[] = [

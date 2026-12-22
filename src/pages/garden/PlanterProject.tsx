@@ -3,7 +3,7 @@ import { type CarouselImage } from "../../components/image-carousel/ImageCarouse
 import image1 from "../../assets/photos/planter/planter-1.webp";
 import image2 from "../../assets/photos/planter/planter-2.webp";
 import image3 from "../../assets/photos/planter/planter-3.webp";
-import image4 from "../../assets/photos/planter/planter-4.webp";
+// import image4 from "../../assets/photos/planter/planter-4.webp";
 import image5 from "../../assets/photos/planter/planter-5.webp";
 import image6 from "../../assets/photos/planter/planter-6.webp";
 import image7 from "../../assets/photos/planter/planter-7.webp";

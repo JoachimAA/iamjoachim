@@ -5,14 +5,20 @@ import { useNavigate } from "react-router";
 interface HeaderButtonProps {
   message: string;
   path: string;
+  color: string;
 }
 
-export default function HeaderButton({ message, path }: HeaderButtonProps) {
+export default function HeaderButton({
+  message,
+  path,
+  color,
+}: HeaderButtonProps) {
   const navigate = useNavigate();
 
   return (
     <Container
       selected={window.location.pathname === path}
+      color={color}
       onClick={() => navigate(path)}
     >
       <H3 message={message} />
@@ -20,7 +26,7 @@ export default function HeaderButton({ message, path }: HeaderButtonProps) {
   );
 }
 
-const Container = styled("div")<{ selected: boolean }>`
+const Container = styled("div")<{ selected: boolean; color: string }>`
   position: relative;
   display: flex;
   justify-content: center;
@@ -28,6 +34,7 @@ const Container = styled("div")<{ selected: boolean }>`
   height: 30px;
   padding: 4px;
   cursor: pointer;
+  color: ${(props) => props.color}
 
   &::after {
     content: "";
@@ -36,7 +43,7 @@ const Container = styled("div")<{ selected: boolean }>`
     bottom: -2px;
     width: calc(100% - 8px);
     height: 2px;
-    background-color: currentColor;
+    background-color: inherit;
     transform: translateX(-50%) scaleX(${(props) => (props.selected ? 1 : 0)});
     transform-origin: center;
     transition: transform 200ms ease;

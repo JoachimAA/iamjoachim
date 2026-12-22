@@ -1,12 +1,12 @@
-import Header from "../components/header/Header";
 import styled from "styled-components";
 import H3 from "../components/typography/H3";
 import HomeImage from "../assets/photos/Home.jpg";
+import TransparentHeader from "../components/header/TransparentHeader";
 
 export default function HomePage() {
   return (
     <HomePageContainer>
-      <Header />
+      <TransparentHeader />
       <TextContainer>
         <BigText message="Joachim Arthey" />
         <H3 message="A place for my projects and passions." />

@@ -1,34 +1,22 @@
 import styled from "styled-components";
-import HeaderButton from "./HeaderButton";
+import HeaderNavigationButtons from "./HeaderNavigationButtons";
 
 export default function Header() {
   return (
     <Root>
-      <HeaderButton message="Home" path="/" />
-      <NavDot />
-      <HeaderButton message="Peg solitaire" path="/peg-solitaire/" />
-      <NavDot />
-      {/* <HeaderButton message="Energy" path="/energy" /> */}
-      <HeaderButton message="Garden" path="/garden/" />
-      <NavDot />
-      <HeaderButton message="Model railway" path="/model-railway/" />
+      <HeaderNavigationButtons color="var(--text-inverse)" />
     </Root>
   );
 }
 
-const Root = styled("div")({
+const Root = styled("header")({
   display: "flex",
   justifyContent: "center",
-  width: "100vw",
-  height: "70px",
   alignItems: "center",
-  gap: "16px",
-});
-
-const NavDot = styled("span")({
-  width: "3px",
-  height: "3px",
-  borderRadius: "30px",
-  backgroundColor: "#252654",
-  flexShrink: 0,
+  width: "100%",
+  minHeight: "70px",
+  padding: "12px 32px",
+  boxSizing: "border-box",
+  backgroundColor: "var(--primary-color)",
+  color: "var(--text-inverse)",
 });

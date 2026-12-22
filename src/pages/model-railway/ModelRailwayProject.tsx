@@ -6,7 +6,7 @@ import image2 from "../../assets/photos/model-railway/model-railway-2.webp";
 import image3 from "../../assets/photos/model-railway/model-railway-3.webp";
 import image4 from "../../assets/photos/model-railway/model-railway-4.webp";
 import image5 from "../../assets/photos/model-railway/model-railway-5.webp";
-import image6 from "../../assets/photos/model-railway/model-railway-6.webp";
+// import image6 from "../../assets/photos/model-railway/model-railway-6.webp";
 import image7 from "../../assets/photos/model-railway/model-railway-7.webp";
 import image8 from "../../assets/photos/model-railway/model-railway-8.webp";
 import image9 from "../../assets/photos/model-railway/model-railway-9.webp";

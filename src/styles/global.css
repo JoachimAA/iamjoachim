@@ -15,10 +15,17 @@
 }
 
 :root {
+  /* Brand colours */
   --primary-color: #232359;
   --secondary-color: #ffffff;
-  --font-family: "Manrope", sans-serif;
+
+  /* Text colours */
+  --text-primary: #232359;
+  --text-inverse: #e4e4ed;
+
+  --font-family: "Sora", sans-serif;
   --font-family-heading: "Sora", sans-serif;
+  /* --font-family: "Manrope", sans-serif; */
 }
 
 * {
