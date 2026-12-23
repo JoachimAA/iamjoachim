@@ -4,7 +4,7 @@ import HomePage from "./pages/HomePage";
 import PegSolitairePage from "./pages/PegSolitairePage";
 import GardenPage from "./pages/garden/GardenPage";
 import ModelRailwayPage from "./pages/model-railway/ModelRailwayPage";
-import BiblePage from "./pages/BiblePage";
+import BiblePage from "./pages/bible/BiblePage";
 
 export default function App() {
   return (
