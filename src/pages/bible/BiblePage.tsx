@@ -100,7 +100,10 @@ const HintNumbers = styled("div")({
   gap: "16px",
 });
 
-const HintNumber = styled("div")<{ selected: boolean }>(({ $selected }) => ({
+const HintNumber = styled("div")<{
+  $selected: boolean;
+  $disabled: boolean;
+}>(({ $selected, $disabled }) => ({
   width: "50px",
   height: "50px",
   borderRadius: "16px",
@@ -108,9 +111,11 @@ const HintNumber = styled("div")<{ selected: boolean }>(({ $selected }) => ({
   display: "flex",
   justifyContent: "center",
   alignItems: "center",
-  backgroundColor: `${$selected ? "yellow" : "none"}`,
+  backgroundColor: $selected ? "yellow" : "transparent",
+  opacity: $disabled ? 0.3 : 1,
+  cursor: $disabled ? "not-allowed" : "pointer",
+  pointerEvents: $disabled ? "none" : "auto",
 }));
-
 const HintContainer = styled("div")({
   width: "500px",
   height: "300px",
